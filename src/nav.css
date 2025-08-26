@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.navBar{
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+}
+
+.logo{
+    font-size: larger;
+    font-weight: 900;
+    background-color: black;
+}
+
+.navContent ul{
+    display: flex;
+    list-style: none;
+    background-color: black;
+    gap: 20px;
+}
+.navContent li{
+    background-color: black;
+}
+
+.navContent a {
+  background-color: black;
+  position: relative;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  display: inline-block;
+  transition: color 0.3s ease;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.navContent a::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 0%;
+  background: white;
+  z-index: -1;
+  transition: width 0.4s ease;
+}
+
+.navContent a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 5px;
+  height: 2px;
+  width: 0%;
+  background: rgb(0, 0, 0);
+  transition: width 0.4s ease;
+  z-index: 1;
+}
+
+.navContent a:hover::before {
+  width: 100%;
+}
+
+.navContent a:hover::after {
+  width: 100%;
+}
+
+.navContent a:hover {
+  color: black;
+}
