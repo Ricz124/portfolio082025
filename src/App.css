@@ -1,4 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif+Caption:ital@0;1&family=Spline+Sans:wght@300..700&display=swap');
+
 *{
     background-color: rgb(38, 38, 38);
     color: white;
+    font-family: 'Spline Sans';
+}
+
+.mainHero {
+    height: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: aqua;
+}
+
+.introHero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 600px;
+    background-color: rgb(105, 32, 174);
+}
+
+.nameHero{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: aquamarine;
+}
+
+.nameHero .name span, .nameHero .name{
+    font-family: 'PT Serif Caption';
+    font-size: 50px;
+    font-weight: bolder;
+}
+
+.nameHero .myName{
+    color: blueviolet;
+}
+
+.nameHero .desc{
+    text-align: center;
 }

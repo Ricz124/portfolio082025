@@ -19,21 +19,14 @@ function App() {
       </div>
 
       <div className='mainHero'>
-        <div className='photoHero'>
-          <div>
-            <div></div>
-            <div></div>
-            <div></div>
-          </div>
-        </div>
         <div className='introHero'>
-          <span className='nameHero'></span>
-          <span className='descHero'></span>
-          <div className='linksHero'>
-            <ul>
-              <li><a href="#"></a></li>
-              <li><a href="#"></a></li>
-            </ul>
+          <div className='nameHero'>
+            <span className='name'>
+              teste, <span className='myName'>Teste Testando</span>
+            </span>
+            <span className='desc'>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, quod deserunt? Dignissimos laborum, qui officia vel id eaque repudiandae beatae? Aliquid, recusandae officiis ut nesciunt doloremque eius? Culpa, adipisci dicta.
+            </span>
           </div>
         </div>
       </div>
